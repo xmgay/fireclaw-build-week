@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fireclaw-build-week-showcase"
+version = "0.1.0"
+description = "Safety-aware embodied-agent framework for firefighting robots"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+authors = [{name = "FireClaw Project"}]
+dependencies = []
+
+[project.scripts]
+fireclaw-showcase = "fireclaw_memory.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
